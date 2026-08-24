@@ -1,0 +1,29 @@
+# JunoAgent 3.0 - Client Shadow Agent Minimal Dependencies
+# For workstation recording agents that send data to central server
+
+# Core Web Client
+httpx>=0.27.0
+requests>=2.32.0
+
+# Data Models
+pydantic>=2.8.0
+
+# Windows Automation (recording only)
+pywinauto>=0.6.8
+uiautomation>=2.0.19
+pywin32>=306
+pyautogui>=0.9.54
+pynput>=1.8.2
+
+# Image Processing (screenshots only)
+pillow>=10.4.0
+
+# System Tray App
+pystray>=0.19.5
+psutil>=7.0.0
+
+# Database (local cache only)
+aiosqlite>=0.20.0
+
+# Configuration
+pyyaml>=6.0.2

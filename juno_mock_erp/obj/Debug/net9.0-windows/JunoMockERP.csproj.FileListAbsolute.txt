@@ -1,0 +1,14 @@
+X:\baba_dev\JunoAgent3.0\juno_mock_erp\bin\Debug\net9.0-windows\JunoMockERP.exe
+X:\baba_dev\JunoAgent3.0\juno_mock_erp\bin\Debug\net9.0-windows\JunoMockERP.deps.json
+X:\baba_dev\JunoAgent3.0\juno_mock_erp\bin\Debug\net9.0-windows\JunoMockERP.runtimeconfig.json
+X:\baba_dev\JunoAgent3.0\juno_mock_erp\bin\Debug\net9.0-windows\JunoMockERP.dll
+X:\baba_dev\JunoAgent3.0\juno_mock_erp\bin\Debug\net9.0-windows\JunoMockERP.pdb
+X:\baba_dev\JunoAgent3.0\juno_mock_erp\obj\Debug\net9.0-windows\JunoMockERP.GeneratedMSBuildEditorConfig.editorconfig
+X:\baba_dev\JunoAgent3.0\juno_mock_erp\obj\Debug\net9.0-windows\JunoMockERP.AssemblyInfoInputs.cache
+X:\baba_dev\JunoAgent3.0\juno_mock_erp\obj\Debug\net9.0-windows\JunoMockERP.AssemblyInfo.cs
+X:\baba_dev\JunoAgent3.0\juno_mock_erp\obj\Debug\net9.0-windows\JunoMockERP.csproj.CoreCompileInputs.cache
+X:\baba_dev\JunoAgent3.0\juno_mock_erp\obj\Debug\net9.0-windows\JunoMockERP.dll
+X:\baba_dev\JunoAgent3.0\juno_mock_erp\obj\Debug\net9.0-windows\refint\JunoMockERP.dll
+X:\baba_dev\JunoAgent3.0\juno_mock_erp\obj\Debug\net9.0-windows\JunoMockERP.pdb
+X:\baba_dev\JunoAgent3.0\juno_mock_erp\obj\Debug\net9.0-windows\JunoMockERP.genruntimeconfig.cache
+X:\baba_dev\JunoAgent3.0\juno_mock_erp\obj\Debug\net9.0-windows\ref\JunoMockERP.dll

@@ -1,0 +1,4 @@
+Item_Code,Description,HSN,Quantity,Unit,Unit_Price,Total_Amount
+BEAR-50,Precision Ball Bearing 50mm,8482,10,PCS,450.0,4500.0
+BEAR-ROLLER,Heavy Duty Roller Bearing,8482,5,PCS,850.0,4250.0
+GREASE-LITH,Synthetic Lithium Grease 1kg,2710,4,CAN,350.0,1400.0
